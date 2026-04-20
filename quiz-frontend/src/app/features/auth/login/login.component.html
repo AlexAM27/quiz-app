@@ -1,0 +1,40 @@
+<div class="login-container">
+  <div class="login-header">
+    <div class="logo">🧠</div>
+    <h1>Добро пожаловать</h1>
+    <p>Проверь свои знания</p>
+  </div>
+
+  <!-- @if (errorMessage) {
+    <div class="error-message">{{ errorMessage }}</div>
+  } -->
+
+  <form
+    class="login-form"
+    [formGroup]="loginForm"
+    (ngSubmit)="onLoginButtonClick()"
+  >
+    <mat-form-field appearance="outline">
+      <mat-label>Имя</mat-label>
+      <input type="text" matInput formControlName="username" />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Пароль</mat-label>
+      <input type="password" matInput formControlName="password" />
+    </mat-form-field>
+
+    <button
+      mat-flat-button
+      type="submit"
+      class="login-button"
+      [disabled]="loginForm.invalid"
+    >
+      Войти
+    </button>
+  </form>
+
+  <!-- <div class="register-link">
+    Don't have an account? <a href="/register">Sign up</a>
+  </div> -->
+</div>
