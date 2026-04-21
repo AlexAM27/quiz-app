@@ -35,6 +35,10 @@ export class AuthService {
     return localStorage.getItem('roel');
   }
 
+  isAdmin(): boolean {
+    return this.getRole() === 'ADMIN';
+  }
+
   isLogedIn(): boolean {
     return !!this.getToken();
   }

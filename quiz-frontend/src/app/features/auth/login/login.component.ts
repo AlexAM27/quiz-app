@@ -10,6 +10,7 @@ import { MatInputModule } from '@angular/material/input';
 import { AuthService } from '../../../core/services/auth.service';
 import { MatButtonModule } from '@angular/material/button';
 import { CommonModule } from '@angular/common';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-login',
@@ -26,6 +27,7 @@ import { CommonModule } from '@angular/common';
 })
 export class LoginComponent {
   private authService = inject(AuthService);
+  private router = inject(Router);
 
   loginForm: FormGroup = new FormGroup({
     username: new FormControl(null, Validators.required),
@@ -35,7 +37,10 @@ export class LoginComponent {
   onLoginButtonClick() {
     console.log('click');
     this.authService.login(this.loginForm.value).subscribe({
-      next: () => this.loginForm.reset(),
+      next: () => {
+        this.router.navigate(['/dashboard']);
+        this.loginForm.reset();
+      },
     });
   }
 }
