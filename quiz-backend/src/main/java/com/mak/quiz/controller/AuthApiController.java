@@ -3,9 +3,9 @@ package com.mak.quiz.controller;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.mak.quiz.dto.AuthResponse;
-import com.mak.quiz.dto.LoginRequest;
-import com.mak.quiz.dto.RegisterRequest;
+import com.mak.quiz.dto.auth.AuthResponse;
+import com.mak.quiz.dto.auth.LoginRequest;
+import com.mak.quiz.dto.auth.RegisterRequest;
 import com.mak.quiz.service.AuthService;
 
 import lombok.RequiredArgsConstructor;

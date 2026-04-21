@@ -17,9 +17,9 @@ import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 import org.springframework.security.crypto.password.PasswordEncoder;
 
-import com.mak.quiz.dto.AuthResponse;
-import com.mak.quiz.dto.LoginRequest;
-import com.mak.quiz.dto.RegisterRequest;
+import com.mak.quiz.dto.auth.AuthResponse;
+import com.mak.quiz.dto.auth.LoginRequest;
+import com.mak.quiz.dto.auth.RegisterRequest;
 import com.mak.quiz.entity.Role;
 import com.mak.quiz.entity.User;
 import com.mak.quiz.repository.UserRepository;

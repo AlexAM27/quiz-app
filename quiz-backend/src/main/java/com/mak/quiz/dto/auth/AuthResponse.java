@@ -1,4 +1,4 @@
-package com.mak.quiz.dto;
+package com.mak.quiz.dto.auth;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
